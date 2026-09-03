@@ -1,0 +1,1 @@
+Collins Cooling & Heating provides dependable [Emergency AC Repair St Augustine](https://palmcoast.chaosads.com/item/1114223/) services for homeowners dealing with unexpected cooling problems. Their experienced team focuses on prompt service, accurate repairs, and reliable solutions to help restore comfort and keep your air conditioning system running efficiently.
